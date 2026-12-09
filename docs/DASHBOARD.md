@@ -1,42 +1,12 @@
 # 📊 GdzieTarg.pl — Dashboard
 
-> Aktualizowany automatycznie codziennie ~04:45 UTC. Ostatnia aktualizacja: **2026-12-08**.
+> Aktualizowany automatycznie codziennie ~04:45 UTC. Ostatnia aktualizacja: **2026-12-09**.
 > Czytaj z telefonu: aplikacja GitHub → repo → `docs/DASHBOARD.md`.
 
 ## 📈 Ruch na stronie
 
-**Odsłony w ostatnich 14 dniach: 2**
-
-| Data | Odsłony | Wykres |
-|---|---:|---|
-| 2026-11-24 | 0 | · |
-| 2026-11-25 | 0 | · |
-| 2026-11-26 | 0 | · |
-| 2026-11-27 | 0 | · |
-| 2026-11-28 | 0 | · |
-| 2026-11-29 | 1 | ██████████████████ |
-| 2026-11-30 | 0 | · |
-| 2026-12-01 | 0 | · |
-| 2026-12-02 | 0 | · |
-| 2026-12-03 | 0 | · |
-| 2026-12-04 | 1 | ██████████████████ |
-| 2026-12-05 | 0 | · |
-| 2026-12-06 | 0 | · |
-| 2026-12-07 | 0 | · |
-| 2026-12-08 | 0 | · |
-
-### Najpopularniejsze strony i zdarzenia (14 dni)
-
-| Ścieżka | Odsłony |
-|---|---:|
-| `/index.html` | 2 |
-
-### 🌿 Walidacja Przycisku-Widmo (14 dni)
-- Kliknięcia „Eko-Weryfikacja": **0**
-- Zapisy e-mail: **0**
-- CTR przycisku: **0.0%** (próg sukcesu: 8%)
-
-Pełne, interaktywne wykresy: [gdzietarg.goatcounter.com](https://gdzietarg.goatcounter.com)
+> ❌ Token GoatCounter nie działa: `GET /api/v0/me` → HTTP 404.
+> Token jest nieprawidłowy lub dotyczy innej witryny. Wygeneruj nowy w [Settings → API](https://gdzietarg.goatcounter.com/user/api) i zaktualizuj sekret `GOATCOUNTER_TOKEN`.
 
 ## 📬 Newsletter
 
