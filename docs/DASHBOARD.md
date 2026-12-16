@@ -5,8 +5,38 @@
 
 ## 📈 Ruch na stronie
 
-> ❌ Token GoatCounter nie działa: `GET /api/v0/me` → HTTP 404.
-> Token jest nieprawidłowy lub dotyczy innej witryny. Wygeneruj nowy w [Settings → API](https://gdzietarg.goatcounter.com/user/api) i zaktualizuj sekret `GOATCOUNTER_TOKEN`.
+**Odsłony w ostatnich 14 dniach: 1**
+
+| Data | Odsłony | Wykres |
+|---|---:|---|
+| 2026-12-02 | 0 | · |
+| 2026-12-03 | 0 | · |
+| 2026-12-04 | 1 | ██████████████████ |
+| 2026-12-05 | 0 | · |
+| 2026-12-06 | 0 | · |
+| 2026-12-07 | 0 | · |
+| 2026-12-08 | 0 | · |
+| 2026-12-09 | 0 | · |
+| 2026-12-10 | 0 | · |
+| 2026-12-11 | 0 | · |
+| 2026-12-12 | 0 | · |
+| 2026-12-13 | 0 | · |
+| 2026-12-14 | 0 | · |
+| 2026-12-15 | 0 | · |
+| 2026-12-16 | 0 | · |
+
+### Najpopularniejsze strony i zdarzenia (14 dni)
+
+| Ścieżka | Odsłony |
+|---|---:|
+| `/index.html` | 1 |
+
+### 🌿 Walidacja Przycisku-Widmo (14 dni)
+- Kliknięcia „Eko-Weryfikacja": **0**
+- Zapisy e-mail: **0**
+- CTR przycisku: **0.0%** (próg sukcesu: 8%)
+
+Pełne, interaktywne wykresy: [gdzietarg.goatcounter.com](https://gdzietarg.goatcounter.com)
 
 ## 📬 Newsletter
 
